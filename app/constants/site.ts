@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create appointment, provider, and intake models",
       "Map deposits to confirmed bookings",
       "Replace placeholder content with scheduling and patient portal views"
+    ]
+  },
+  "login": {
+    "eyebrow": "Patient access",
+    "title": "Make appointment access feel calm, trustworthy, and ready for the next visit.",
+    "description": "Sign in to review bookings, intake steps, deposits, and practice messages without calling the front desk.",
+    "audience": "Patients, care teams, and booked local-service customers",
+    "emailLabel": "Patient email",
+    "emailPlaceholder": "patient@example.com",
+    "emailHint": "Use the email linked to your booking, intake form, or care plan.",
+    "trustPoints": [
+      "Patients can confirm bookings, visit details, and follow-up without extra phone traffic.",
+      "Deposits, appointment status, and provider communication stay under one identity.",
+      "The login page can build trust before visitors ever reach the booking workflow."
     ]
   },
   "heroMetrics": [
